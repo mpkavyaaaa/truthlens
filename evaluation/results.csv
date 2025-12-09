@@ -1,0 +1,7 @@
+file,label,fake_score,real_score,verdict
+/Users/kavya/Documents/deepfake_web_package/evaluation/real/real_like_1.png,real,0.5772044882178307,0.42279552782929386,Uncertain / Mixed
+/Users/kavya/Documents/deepfake_web_package/evaluation/real/real_like_2.png,real,0.5686146393418312,0.43138532549346564,Uncertain / Mixed
+/Users/kavya/Documents/deepfake_web_package/evaluation/real/real_like_3.png,real,0.561856597661972,0.4381433606686187,Uncertain / Mixed
+/Users/kavya/Documents/deepfake_web_package/evaluation/fake/fake_like_1.png,fake,0.5817060694098473,0.4182939477323089,Uncertain / Mixed
+/Users/kavya/Documents/deepfake_web_package/evaluation/fake/fake_like_2.png,fake,0.6190452873706818,0.38095468092069495,Uncertain / Mixed
+/Users/kavya/Documents/deepfake_web_package/evaluation/fake/fake_like_3.png,fake,0.7663079500198364,0.23369205147901084,Uncertain / Mixed

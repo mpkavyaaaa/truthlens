@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>TruthLens – AI Image & Video Detector</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="page">
+    <header class="hero">
+      <div class="hero-text">
+        <h1>TruthLens</h1>
+        <p>Upload an image or video and we’ll estimate how likely it is to be AI-generated.</p>
+      </div>
+      <div class="hero-status">
+        <div id="backend-status" class="status-pill status-pill--unknown">
+          Checking backend…
+        </div>
+      </div>
+    </header>
+
+    <main class="layout">
+      <section class="card upload-card">
+        <h2>1. Upload media</h2>
+        <div class="type-toggle">
+          <button class="toggle-btn active" data-type="image">Image</button>
+          <button class="toggle-btn" data-type="video">Video</button>
+        </div>
+
+        <div id="dropzone" class="dropzone">
+          <p>Drop a file here or click to browse</p>
+          <span class="hint">Best results on clear human faces</span>
+          <input id="file-input" type="file" hidden />
+        </div>
+
+        <div id="file-pill" class="file-pill" hidden>
+          <span id="file-name"></span>
+          <button id="clear-file">×</button>
+        </div>
+
+        <button id="scan-btn" disabled>Run authenticity scan</button>
+      </section>
+
+      <section class="card results-card">
+        <h2>2. Result</h2>
+        <div class="scores">
+          <div class="score">
+            <h3>AI likelihood</h3>
+            <p id="fake-score">–</p>
+          </div>
+          <div class="score">
+            <h3>Real likelihood</h3>
+            <p id="real-score">–</p>
+          </div>
+        </div>
+
+        <div class="verdict">
+          <h3 id="verdict-text">No scan yet</h3>
+          <p id="verdict-caption">Upload content and run a scan to see results.</p>
+        </div>
+
+        <div id="timeline" class="timeline" hidden>
+          <h4>Video frame scores</h4>
+          <div id="timeline-bar" class="timeline-bar"></div>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
